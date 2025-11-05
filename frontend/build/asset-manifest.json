@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.56210053.css",
+    "main.js": "/static/js/main.84bb5d9a.js",
+    "static/media/important-article-of-indian-constitution.webp": "/static/media/important-article-of-indian-constitution.c9e67cd9ab59e698e4be.webp",
+    "index.html": "/index.html",
+    "main.56210053.css.map": "/static/css/main.56210053.css.map",
+    "main.84bb5d9a.js.map": "/static/js/main.84bb5d9a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.56210053.css",
+    "static/js/main.84bb5d9a.js"
+  ]
+}
